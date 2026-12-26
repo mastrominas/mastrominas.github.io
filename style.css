@@ -275,6 +275,13 @@ h2 + .year { margin-top: 0; }
 }
 
 .pub-authors { margin-top: 0.15rem; }
+
+.pub-abstract {
+  margin: 0.55rem 0 0.2rem;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
 .pub-venue { color: var(--muted); }
 
 .pub-links {
